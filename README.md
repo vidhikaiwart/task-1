@@ -9,4 +9,4 @@ Mark tasks as completed
 Delete tasks
 Save tasks in Local Storage
 Tasks remain after page refresh
-Responsive UI design
+
